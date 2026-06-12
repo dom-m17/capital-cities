@@ -1,0 +1,1388 @@
+{
+  "version": 1,
+  "shuffle_seed": 20260612,
+  "countries": [
+    {
+      "name": "Nepal",
+      "iso2": "NP",
+      "capitals": [
+        "Kathmandu"
+      ]
+    },
+    {
+      "name": "Bolivia",
+      "iso2": "BO",
+      "capitals": [
+        "Sucre (constitutional)",
+        "La Paz (seat of government)"
+      ]
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "AZ",
+      "capitals": [
+        "Baku"
+      ]
+    },
+    {
+      "name": "Belarus",
+      "iso2": "BY",
+      "capitals": [
+        "Minsk"
+      ]
+    },
+    {
+      "name": "Dominican Republic",
+      "iso2": "DO",
+      "capitals": [
+        "Santo Domingo"
+      ]
+    },
+    {
+      "name": "Fiji",
+      "iso2": "FJ",
+      "capitals": [
+        "Suva"
+      ]
+    },
+    {
+      "name": "Kiribati",
+      "iso2": "KI",
+      "capitals": [
+        "South Tarawa"
+      ]
+    },
+    {
+      "name": "Italy",
+      "iso2": "IT",
+      "capitals": [
+        "Rome"
+      ]
+    },
+    {
+      "name": "Iran",
+      "iso2": "IR",
+      "capitals": [
+        "Tehran"
+      ]
+    },
+    {
+      "name": "United Arab Emirates",
+      "iso2": "AE",
+      "capitals": [
+        "Abu Dhabi"
+      ]
+    },
+    {
+      "name": "Dominica",
+      "iso2": "DM",
+      "capitals": [
+        "Roseau"
+      ]
+    },
+    {
+      "name": "Russia",
+      "iso2": "RU",
+      "capitals": [
+        "Moscow"
+      ]
+    },
+    {
+      "name": "Brunei",
+      "iso2": "BN",
+      "capitals": [
+        "Bandar Seri Begawan"
+      ]
+    },
+    {
+      "name": "Kenya",
+      "iso2": "KE",
+      "capitals": [
+        "Nairobi"
+      ]
+    },
+    {
+      "name": "Niger",
+      "iso2": "NE",
+      "capitals": [
+        "Niamey"
+      ]
+    },
+    {
+      "name": "Indonesia",
+      "iso2": "ID",
+      "capitals": [
+        "Jakarta"
+      ],
+      "note": "Capital relocation to Nusantara in progress"
+    },
+    {
+      "name": "Australia",
+      "iso2": "AU",
+      "capitals": [
+        "Canberra"
+      ]
+    },
+    {
+      "name": "Peru",
+      "iso2": "PE",
+      "capitals": [
+        "Lima"
+      ]
+    },
+    {
+      "name": "Ukraine",
+      "iso2": "UA",
+      "capitals": [
+        "Kyiv"
+      ]
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "AG",
+      "capitals": [
+        "Saint John's"
+      ]
+    },
+    {
+      "name": "United States",
+      "iso2": "US",
+      "capitals": [
+        "Washington, D.C."
+      ]
+    },
+    {
+      "name": "Iraq",
+      "iso2": "IQ",
+      "capitals": [
+        "Baghdad"
+      ]
+    },
+    {
+      "name": "Papua New Guinea",
+      "iso2": "PG",
+      "capitals": [
+        "Port Moresby"
+      ]
+    },
+    {
+      "name": "Israel",
+      "iso2": "IL",
+      "capitals": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "name": "Morocco",
+      "iso2": "MA",
+      "capitals": [
+        "Rabat"
+      ]
+    },
+    {
+      "name": "Algeria",
+      "iso2": "DZ",
+      "capitals": [
+        "Algiers"
+      ]
+    },
+    {
+      "name": "Costa Rica",
+      "iso2": "CR",
+      "capitals": [
+        "San José"
+      ]
+    },
+    {
+      "name": "Madagascar",
+      "iso2": "MG",
+      "capitals": [
+        "Antananarivo"
+      ]
+    },
+    {
+      "name": "Republic of the Congo",
+      "iso2": "CG",
+      "capitals": [
+        "Brazzaville"
+      ]
+    },
+    {
+      "name": "New Zealand",
+      "iso2": "NZ",
+      "capitals": [
+        "Wellington"
+      ]
+    },
+    {
+      "name": "Grenada",
+      "iso2": "GD",
+      "capitals": [
+        "Saint George's"
+      ]
+    },
+    {
+      "name": "Rwanda",
+      "iso2": "RW",
+      "capitals": [
+        "Kigali"
+      ]
+    },
+    {
+      "name": "Estonia",
+      "iso2": "EE",
+      "capitals": [
+        "Tallinn"
+      ]
+    },
+    {
+      "name": "Türkiye",
+      "iso2": "TR",
+      "capitals": [
+        "Ankara"
+      ]
+    },
+    {
+      "name": "Sri Lanka",
+      "iso2": "LK",
+      "capitals": [
+        "Sri Jayawardenepura Kotte"
+      ],
+      "note": "Colombo is the executive and commercial centre"
+    },
+    {
+      "name": "Cameroon",
+      "iso2": "CM",
+      "capitals": [
+        "Yaoundé"
+      ]
+    },
+    {
+      "name": "Haiti",
+      "iso2": "HT",
+      "capitals": [
+        "Port-au-Prince"
+      ]
+    },
+    {
+      "name": "Uganda",
+      "iso2": "UG",
+      "capitals": [
+        "Kampala"
+      ]
+    },
+    {
+      "name": "Pakistan",
+      "iso2": "PK",
+      "capitals": [
+        "Islamabad"
+      ]
+    },
+    {
+      "name": "Saudi Arabia",
+      "iso2": "SA",
+      "capitals": [
+        "Riyadh"
+      ]
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "NL",
+      "capitals": [
+        "Amsterdam"
+      ],
+      "note": "The Hague is the seat of government"
+    },
+    {
+      "name": "Equatorial Guinea",
+      "iso2": "GQ",
+      "capitals": [
+        "Ciudad de la Paz"
+      ],
+      "note": "Proclaimed capital by decree in January 2026; Malabo is the former capital and de facto seat during the relocation"
+    },
+    {
+      "name": "Guatemala",
+      "iso2": "GT",
+      "capitals": [
+        "Guatemala City"
+      ]
+    },
+    {
+      "name": "Monaco",
+      "iso2": "MC",
+      "capitals": [
+        "Monaco"
+      ]
+    },
+    {
+      "name": "Liberia",
+      "iso2": "LR",
+      "capitals": [
+        "Monrovia"
+      ]
+    },
+    {
+      "name": "Benin",
+      "iso2": "BJ",
+      "capitals": [
+        "Porto-Novo"
+      ],
+      "note": "Cotonou is the seat of government"
+    },
+    {
+      "name": "Bahrain",
+      "iso2": "BH",
+      "capitals": [
+        "Manama"
+      ]
+    },
+    {
+      "name": "Slovenia",
+      "iso2": "SI",
+      "capitals": [
+        "Ljubljana"
+      ]
+    },
+    {
+      "name": "Mauritius",
+      "iso2": "MU",
+      "capitals": [
+        "Port Louis"
+      ]
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "CH",
+      "capitals": [
+        "Bern"
+      ]
+    },
+    {
+      "name": "France",
+      "iso2": "FR",
+      "capitals": [
+        "Paris"
+      ]
+    },
+    {
+      "name": "Angola",
+      "iso2": "AO",
+      "capitals": [
+        "Luanda"
+      ]
+    },
+    {
+      "name": "Hungary",
+      "iso2": "HU",
+      "capitals": [
+        "Budapest"
+      ]
+    },
+    {
+      "name": "Canada",
+      "iso2": "CA",
+      "capitals": [
+        "Ottawa"
+      ]
+    },
+    {
+      "name": "Saint Vincent and the Grenadines",
+      "iso2": "VC",
+      "capitals": [
+        "Kingstown"
+      ]
+    },
+    {
+      "name": "Czechia",
+      "iso2": "CZ",
+      "capitals": [
+        "Prague"
+      ]
+    },
+    {
+      "name": "San Marino",
+      "iso2": "SM",
+      "capitals": [
+        "San Marino"
+      ]
+    },
+    {
+      "name": "Samoa",
+      "iso2": "WS",
+      "capitals": [
+        "Apia"
+      ]
+    },
+    {
+      "name": "Côte d'Ivoire",
+      "iso2": "CI",
+      "capitals": [
+        "Yamoussoukro"
+      ],
+      "note": "Abidjan is the de facto seat of government"
+    },
+    {
+      "name": "South Korea",
+      "iso2": "KR",
+      "capitals": [
+        "Seoul"
+      ]
+    },
+    {
+      "name": "Slovakia",
+      "iso2": "SK",
+      "capitals": [
+        "Bratislava"
+      ]
+    },
+    {
+      "name": "Botswana",
+      "iso2": "BW",
+      "capitals": [
+        "Gaborone"
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "GB",
+      "capitals": [
+        "London"
+      ]
+    },
+    {
+      "name": "Honduras",
+      "iso2": "HN",
+      "capitals": [
+        "Tegucigalpa"
+      ]
+    },
+    {
+      "name": "Moldova",
+      "iso2": "MD",
+      "capitals": [
+        "Chișinău"
+      ]
+    },
+    {
+      "name": "Saint Kitts and Nevis",
+      "iso2": "KN",
+      "capitals": [
+        "Basseterre"
+      ]
+    },
+    {
+      "name": "Laos",
+      "iso2": "LA",
+      "capitals": [
+        "Vientiane"
+      ]
+    },
+    {
+      "name": "Central African Republic",
+      "iso2": "CF",
+      "capitals": [
+        "Bangui"
+      ]
+    },
+    {
+      "name": "Tonga",
+      "iso2": "TO",
+      "capitals": [
+        "Nuku'alofa"
+      ]
+    },
+    {
+      "name": "Afghanistan",
+      "iso2": "AF",
+      "capitals": [
+        "Kabul"
+      ]
+    },
+    {
+      "name": "Mali",
+      "iso2": "ML",
+      "capitals": [
+        "Bamako"
+      ]
+    },
+    {
+      "name": "Bangladesh",
+      "iso2": "BD",
+      "capitals": [
+        "Dhaka"
+      ]
+    },
+    {
+      "name": "Cyprus",
+      "iso2": "CY",
+      "capitals": [
+        "Nicosia"
+      ]
+    },
+    {
+      "name": "Syria",
+      "iso2": "SY",
+      "capitals": [
+        "Damascus"
+      ]
+    },
+    {
+      "name": "Tanzania",
+      "iso2": "TZ",
+      "capitals": [
+        "Dodoma"
+      ]
+    },
+    {
+      "name": "Luxembourg",
+      "iso2": "LU",
+      "capitals": [
+        "Luxembourg"
+      ]
+    },
+    {
+      "name": "Greece",
+      "iso2": "GR",
+      "capitals": [
+        "Athens"
+      ]
+    },
+    {
+      "name": "Nicaragua",
+      "iso2": "NI",
+      "capitals": [
+        "Managua"
+      ]
+    },
+    {
+      "name": "Ireland",
+      "iso2": "IE",
+      "capitals": [
+        "Dublin"
+      ]
+    },
+    {
+      "name": "Suriname",
+      "iso2": "SR",
+      "capitals": [
+        "Paramaribo"
+      ]
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "capitals": [
+        "Sarajevo"
+      ]
+    },
+    {
+      "name": "Latvia",
+      "iso2": "LV",
+      "capitals": [
+        "Riga"
+      ]
+    },
+    {
+      "name": "Ghana",
+      "iso2": "GH",
+      "capitals": [
+        "Accra"
+      ]
+    },
+    {
+      "name": "Chile",
+      "iso2": "CL",
+      "capitals": [
+        "Santiago"
+      ]
+    },
+    {
+      "name": "Vietnam",
+      "iso2": "VN",
+      "capitals": [
+        "Hanoi"
+      ]
+    },
+    {
+      "name": "Kuwait",
+      "iso2": "KW",
+      "capitals": [
+        "Kuwait City"
+      ]
+    },
+    {
+      "name": "Liechtenstein",
+      "iso2": "LI",
+      "capitals": [
+        "Vaduz"
+      ]
+    },
+    {
+      "name": "Djibouti",
+      "iso2": "DJ",
+      "capitals": [
+        "Djibouti"
+      ]
+    },
+    {
+      "name": "China",
+      "iso2": "CN",
+      "capitals": [
+        "Beijing"
+      ]
+    },
+    {
+      "name": "Marshall Islands",
+      "iso2": "MH",
+      "capitals": [
+        "Majuro"
+      ]
+    },
+    {
+      "name": "North Macedonia",
+      "iso2": "MK",
+      "capitals": [
+        "Skopje"
+      ]
+    },
+    {
+      "name": "Tuvalu",
+      "iso2": "TV",
+      "capitals": [
+        "Funafuti"
+      ]
+    },
+    {
+      "name": "Belize",
+      "iso2": "BZ",
+      "capitals": [
+        "Belmopan"
+      ]
+    },
+    {
+      "name": "Guinea",
+      "iso2": "GN",
+      "capitals": [
+        "Conakry"
+      ]
+    },
+    {
+      "name": "Philippines",
+      "iso2": "PH",
+      "capitals": [
+        "Manila"
+      ]
+    },
+    {
+      "name": "Gabon",
+      "iso2": "GA",
+      "capitals": [
+        "Libreville"
+      ]
+    },
+    {
+      "name": "Oman",
+      "iso2": "OM",
+      "capitals": [
+        "Muscat"
+      ]
+    },
+    {
+      "name": "Mexico",
+      "iso2": "MX",
+      "capitals": [
+        "Mexico City"
+      ]
+    },
+    {
+      "name": "Qatar",
+      "iso2": "QA",
+      "capitals": [
+        "Doha"
+      ]
+    },
+    {
+      "name": "Malawi",
+      "iso2": "MW",
+      "capitals": [
+        "Lilongwe"
+      ]
+    },
+    {
+      "name": "Palau",
+      "iso2": "PW",
+      "capitals": [
+        "Ngerulmud"
+      ]
+    },
+    {
+      "name": "Serbia",
+      "iso2": "RS",
+      "capitals": [
+        "Belgrade"
+      ]
+    },
+    {
+      "name": "Croatia",
+      "iso2": "HR",
+      "capitals": [
+        "Zagreb"
+      ]
+    },
+    {
+      "name": "Kazakhstan",
+      "iso2": "KZ",
+      "capitals": [
+        "Astana"
+      ]
+    },
+    {
+      "name": "India",
+      "iso2": "IN",
+      "capitals": [
+        "New Delhi"
+      ]
+    },
+    {
+      "name": "Myanmar",
+      "iso2": "MM",
+      "capitals": [
+        "Naypyidaw"
+      ]
+    },
+    {
+      "name": "Chad",
+      "iso2": "TD",
+      "capitals": [
+        "N'Djamena"
+      ]
+    },
+    {
+      "name": "North Korea",
+      "iso2": "KP",
+      "capitals": [
+        "Pyongyang"
+      ]
+    },
+    {
+      "name": "Poland",
+      "iso2": "PL",
+      "capitals": [
+        "Warsaw"
+      ]
+    },
+    {
+      "name": "Tajikistan",
+      "iso2": "TJ",
+      "capitals": [
+        "Dushanbe"
+      ]
+    },
+    {
+      "name": "Ecuador",
+      "iso2": "EC",
+      "capitals": [
+        "Quito"
+      ]
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "ET",
+      "capitals": [
+        "Addis Ababa"
+      ]
+    },
+    {
+      "name": "Bulgaria",
+      "iso2": "BG",
+      "capitals": [
+        "Sofia"
+      ]
+    },
+    {
+      "name": "Albania",
+      "iso2": "AL",
+      "capitals": [
+        "Tirana"
+      ]
+    },
+    {
+      "name": "Egypt",
+      "iso2": "EG",
+      "capitals": [
+        "Cairo"
+      ],
+      "note": "Government functions relocating to the New Capital east of Cairo"
+    },
+    {
+      "name": "Paraguay",
+      "iso2": "PY",
+      "capitals": [
+        "Asunción"
+      ]
+    },
+    {
+      "name": "Norway",
+      "iso2": "NO",
+      "capitals": [
+        "Oslo"
+      ]
+    },
+    {
+      "name": "Micronesia",
+      "iso2": "FM",
+      "capitals": [
+        "Palikir"
+      ]
+    },
+    {
+      "name": "South Africa",
+      "iso2": "ZA",
+      "capitals": [
+        "Pretoria (executive)",
+        "Cape Town (legislative)",
+        "Bloemfontein (judicial)"
+      ]
+    },
+    {
+      "name": "Gambia",
+      "iso2": "GM",
+      "capitals": [
+        "Banjul"
+      ]
+    },
+    {
+      "name": "Jordan",
+      "iso2": "JO",
+      "capitals": [
+        "Amman"
+      ]
+    },
+    {
+      "name": "Uruguay",
+      "iso2": "UY",
+      "capitals": [
+        "Montevideo"
+      ]
+    },
+    {
+      "name": "Portugal",
+      "iso2": "PT",
+      "capitals": [
+        "Lisbon"
+      ]
+    },
+    {
+      "name": "Iceland",
+      "iso2": "IS",
+      "capitals": [
+        "Reykjavík"
+      ]
+    },
+    {
+      "name": "Bhutan",
+      "iso2": "BT",
+      "capitals": [
+        "Thimphu"
+      ]
+    },
+    {
+      "name": "Saint Lucia",
+      "iso2": "LC",
+      "capitals": [
+        "Castries"
+      ]
+    },
+    {
+      "name": "Burundi",
+      "iso2": "BI",
+      "capitals": [
+        "Gitega"
+      ],
+      "note": "Bujumbura is the economic capital"
+    },
+    {
+      "name": "Tunisia",
+      "iso2": "TN",
+      "capitals": [
+        "Tunis"
+      ]
+    },
+    {
+      "name": "Singapore",
+      "iso2": "SG",
+      "capitals": [
+        "Singapore"
+      ]
+    },
+    {
+      "name": "Germany",
+      "iso2": "DE",
+      "capitals": [
+        "Berlin"
+      ]
+    },
+    {
+      "name": "Lesotho",
+      "iso2": "LS",
+      "capitals": [
+        "Maseru"
+      ]
+    },
+    {
+      "name": "Romania",
+      "iso2": "RO",
+      "capitals": [
+        "Bucharest"
+      ]
+    },
+    {
+      "name": "Argentina",
+      "iso2": "AR",
+      "capitals": [
+        "Buenos Aires"
+      ]
+    },
+    {
+      "name": "Armenia",
+      "iso2": "AM",
+      "capitals": [
+        "Yerevan"
+      ]
+    },
+    {
+      "name": "Nauru",
+      "iso2": "NR",
+      "capitals": [
+        "Yaren"
+      ],
+      "note": "De facto; Nauru has no official capital"
+    },
+    {
+      "name": "Venezuela",
+      "iso2": "VE",
+      "capitals": [
+        "Caracas"
+      ]
+    },
+    {
+      "name": "Yemen",
+      "iso2": "YE",
+      "capitals": [
+        "Sana'a"
+      ],
+      "note": "Aden is the temporary seat of the internationally recognized government"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "BB",
+      "capitals": [
+        "Bridgetown"
+      ]
+    },
+    {
+      "name": "Brazil",
+      "iso2": "BR",
+      "capitals": [
+        "Brasília"
+      ]
+    },
+    {
+      "name": "Guyana",
+      "iso2": "GY",
+      "capitals": [
+        "Georgetown"
+      ]
+    },
+    {
+      "name": "Guinea-Bissau",
+      "iso2": "GW",
+      "capitals": [
+        "Bissau"
+      ]
+    },
+    {
+      "name": "Libya",
+      "iso2": "LY",
+      "capitals": [
+        "Tripoli"
+      ]
+    },
+    {
+      "name": "Senegal",
+      "iso2": "SN",
+      "capitals": [
+        "Dakar"
+      ]
+    },
+    {
+      "name": "Mauritania",
+      "iso2": "MR",
+      "capitals": [
+        "Nouakchott"
+      ]
+    },
+    {
+      "name": "Solomon Islands",
+      "iso2": "SB",
+      "capitals": [
+        "Honiara"
+      ]
+    },
+    {
+      "name": "Kyrgyzstan",
+      "iso2": "KG",
+      "capitals": [
+        "Bishkek"
+      ]
+    },
+    {
+      "name": "Timor-Leste",
+      "iso2": "TL",
+      "capitals": [
+        "Dili"
+      ]
+    },
+    {
+      "name": "São Tomé and Príncipe",
+      "iso2": "ST",
+      "capitals": [
+        "São Tomé"
+      ]
+    },
+    {
+      "name": "Mozambique",
+      "iso2": "MZ",
+      "capitals": [
+        "Maputo"
+      ]
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "ER",
+      "capitals": [
+        "Asmara"
+      ]
+    },
+    {
+      "name": "Sudan",
+      "iso2": "SD",
+      "capitals": [
+        "Khartoum"
+      ]
+    },
+    {
+      "name": "Democratic Republic of the Congo",
+      "iso2": "CD",
+      "capitals": [
+        "Kinshasa"
+      ]
+    },
+    {
+      "name": "Jamaica",
+      "iso2": "JM",
+      "capitals": [
+        "Kingston"
+      ]
+    },
+    {
+      "name": "Vanuatu",
+      "iso2": "VU",
+      "capitals": [
+        "Port Vila"
+      ]
+    },
+    {
+      "name": "Colombia",
+      "iso2": "CO",
+      "capitals": [
+        "Bogotá"
+      ]
+    },
+    {
+      "name": "Zimbabwe",
+      "iso2": "ZW",
+      "capitals": [
+        "Harare"
+      ]
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "iso2": "TT",
+      "capitals": [
+        "Port of Spain"
+      ]
+    },
+    {
+      "name": "Eswatini",
+      "iso2": "SZ",
+      "capitals": [
+        "Mbabane (executive)",
+        "Lobamba (legislative)"
+      ]
+    },
+    {
+      "name": "Comoros",
+      "iso2": "KM",
+      "capitals": [
+        "Moroni"
+      ]
+    },
+    {
+      "name": "Seychelles",
+      "iso2": "SC",
+      "capitals": [
+        "Victoria"
+      ]
+    },
+    {
+      "name": "Namibia",
+      "iso2": "NA",
+      "capitals": [
+        "Windhoek"
+      ]
+    },
+    {
+      "name": "Georgia",
+      "iso2": "GE",
+      "capitals": [
+        "Tbilisi"
+      ]
+    },
+    {
+      "name": "Mongolia",
+      "iso2": "MN",
+      "capitals": [
+        "Ulaanbaatar"
+      ]
+    },
+    {
+      "name": "Belgium",
+      "iso2": "BE",
+      "capitals": [
+        "Brussels"
+      ]
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "BS",
+      "capitals": [
+        "Nassau"
+      ]
+    },
+    {
+      "name": "Montenegro",
+      "iso2": "ME",
+      "capitals": [
+        "Podgorica"
+      ],
+      "note": "Cetinje is the constitutionally designated Old Royal Capital"
+    },
+    {
+      "name": "Andorra",
+      "iso2": "AD",
+      "capitals": [
+        "Andorra la Vella"
+      ]
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "BF",
+      "capitals": [
+        "Ouagadougou"
+      ]
+    },
+    {
+      "name": "Zambia",
+      "iso2": "ZM",
+      "capitals": [
+        "Lusaka"
+      ]
+    },
+    {
+      "name": "Lithuania",
+      "iso2": "LT",
+      "capitals": [
+        "Vilnius"
+      ]
+    },
+    {
+      "name": "Somalia",
+      "iso2": "SO",
+      "capitals": [
+        "Mogadishu"
+      ]
+    },
+    {
+      "name": "Malaysia",
+      "iso2": "MY",
+      "capitals": [
+        "Kuala Lumpur"
+      ],
+      "note": "Putrajaya is the administrative centre"
+    },
+    {
+      "name": "Sweden",
+      "iso2": "SE",
+      "capitals": [
+        "Stockholm"
+      ]
+    },
+    {
+      "name": "El Salvador",
+      "iso2": "SV",
+      "capitals": [
+        "San Salvador"
+      ]
+    },
+    {
+      "name": "Spain",
+      "iso2": "ES",
+      "capitals": [
+        "Madrid"
+      ]
+    },
+    {
+      "name": "Denmark",
+      "iso2": "DK",
+      "capitals": [
+        "Copenhagen"
+      ]
+    },
+    {
+      "name": "Uzbekistan",
+      "iso2": "UZ",
+      "capitals": [
+        "Tashkent"
+      ]
+    },
+    {
+      "name": "Turkmenistan",
+      "iso2": "TM",
+      "capitals": [
+        "Ashgabat"
+      ]
+    },
+    {
+      "name": "Togo",
+      "iso2": "TG",
+      "capitals": [
+        "Lomé"
+      ]
+    },
+    {
+      "name": "Panama",
+      "iso2": "PA",
+      "capitals": [
+        "Panama City"
+      ]
+    },
+    {
+      "name": "Vatican City",
+      "iso2": "VA",
+      "capitals": [
+        "Vatican City"
+      ]
+    },
+    {
+      "name": "Sierra Leone",
+      "iso2": "SL",
+      "capitals": [
+        "Freetown"
+      ]
+    },
+    {
+      "name": "Cambodia",
+      "iso2": "KH",
+      "capitals": [
+        "Phnom Penh"
+      ]
+    },
+    {
+      "name": "Cuba",
+      "iso2": "CU",
+      "capitals": [
+        "Havana"
+      ]
+    },
+    {
+      "name": "Thailand",
+      "iso2": "TH",
+      "capitals": [
+        "Bangkok"
+      ]
+    },
+    {
+      "name": "Nigeria",
+      "iso2": "NG",
+      "capitals": [
+        "Abuja"
+      ]
+    },
+    {
+      "name": "Malta",
+      "iso2": "MT",
+      "capitals": [
+        "Valletta"
+      ]
+    },
+    {
+      "name": "South Sudan",
+      "iso2": "SS",
+      "capitals": [
+        "Juba"
+      ]
+    },
+    {
+      "name": "Finland",
+      "iso2": "FI",
+      "capitals": [
+        "Helsinki"
+      ]
+    },
+    {
+      "name": "Japan",
+      "iso2": "JP",
+      "capitals": [
+        "Tokyo"
+      ]
+    },
+    {
+      "name": "Palestine",
+      "iso2": "PS",
+      "capitals": [
+        "Ramallah"
+      ],
+      "note": "De facto administrative centre"
+    },
+    {
+      "name": "Austria",
+      "iso2": "AT",
+      "capitals": [
+        "Vienna"
+      ]
+    },
+    {
+      "name": "Maldives",
+      "iso2": "MV",
+      "capitals": [
+        "Malé"
+      ]
+    },
+    {
+      "name": "Lebanon",
+      "iso2": "LB",
+      "capitals": [
+        "Beirut"
+      ]
+    },
+    {
+      "name": "Cabo Verde",
+      "iso2": "CV",
+      "capitals": [
+        "Praia"
+      ]
+    }
+  ]
+}

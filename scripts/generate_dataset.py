@@ -1,0 +1,286 @@
+"""Regenerate data/countries.json.
+
+The country list below is curated by hand (193 UN member states plus the
+two observer states, Vatican City and Palestine) and kept alphabetical
+here for reviewability. The output is shuffled exactly once with the
+recorded seed and must never be re-ordered after the first send: the
+daily selection is `days_since_epoch % len(countries)`, so reordering
+re-phases the cycle.
+
+Usage: python scripts/generate_dataset.py
+"""
+
+import json
+import random
+from pathlib import Path
+
+SHUFFLE_SEED = 20260612
+OUTPUT = Path(__file__).resolve().parents[1] / "data" / "countries.json"
+
+# (name, iso2, [capitals], optional data-only note - never sent in the SMS)
+COUNTRIES = [
+    ("Afghanistan", "AF", ["Kabul"], None),
+    ("Albania", "AL", ["Tirana"], None),
+    ("Algeria", "DZ", ["Algiers"], None),
+    ("Andorra", "AD", ["Andorra la Vella"], None),
+    ("Angola", "AO", ["Luanda"], None),
+    ("Antigua and Barbuda", "AG", ["Saint John's"], None),
+    ("Argentina", "AR", ["Buenos Aires"], None),
+    ("Armenia", "AM", ["Yerevan"], None),
+    ("Australia", "AU", ["Canberra"], None),
+    ("Austria", "AT", ["Vienna"], None),
+    ("Azerbaijan", "AZ", ["Baku"], None),
+    ("Bahamas", "BS", ["Nassau"], None),
+    ("Bahrain", "BH", ["Manama"], None),
+    ("Bangladesh", "BD", ["Dhaka"], None),
+    ("Barbados", "BB", ["Bridgetown"], None),
+    ("Belarus", "BY", ["Minsk"], None),
+    ("Belgium", "BE", ["Brussels"], None),
+    ("Belize", "BZ", ["Belmopan"], None),
+    ("Benin", "BJ", ["Porto-Novo"], "Cotonou is the seat of government"),
+    ("Bhutan", "BT", ["Thimphu"], None),
+    (
+        "Bolivia",
+        "BO",
+        ["Sucre (constitutional)", "La Paz (seat of government)"],
+        None,
+    ),
+    ("Bosnia and Herzegovina", "BA", ["Sarajevo"], None),
+    ("Botswana", "BW", ["Gaborone"], None),
+    ("Brazil", "BR", ["Brasília"], None),
+    ("Brunei", "BN", ["Bandar Seri Begawan"], None),
+    ("Bulgaria", "BG", ["Sofia"], None),
+    ("Burkina Faso", "BF", ["Ouagadougou"], None),
+    ("Burundi", "BI", ["Gitega"], "Bujumbura is the economic capital"),
+    ("Cabo Verde", "CV", ["Praia"], None),
+    ("Cambodia", "KH", ["Phnom Penh"], None),
+    ("Cameroon", "CM", ["Yaoundé"], None),
+    ("Canada", "CA", ["Ottawa"], None),
+    ("Central African Republic", "CF", ["Bangui"], None),
+    ("Chad", "TD", ["N'Djamena"], None),
+    ("Chile", "CL", ["Santiago"], None),
+    ("China", "CN", ["Beijing"], None),
+    ("Colombia", "CO", ["Bogotá"], None),
+    ("Comoros", "KM", ["Moroni"], None),
+    ("Costa Rica", "CR", ["San José"], None),
+    (
+        "Côte d'Ivoire",
+        "CI",
+        ["Yamoussoukro"],
+        "Abidjan is the de facto seat of government",
+    ),
+    ("Croatia", "HR", ["Zagreb"], None),
+    ("Cuba", "CU", ["Havana"], None),
+    ("Cyprus", "CY", ["Nicosia"], None),
+    ("Czechia", "CZ", ["Prague"], None),
+    ("Democratic Republic of the Congo", "CD", ["Kinshasa"], None),
+    ("Denmark", "DK", ["Copenhagen"], None),
+    ("Djibouti", "DJ", ["Djibouti"], None),
+    ("Dominica", "DM", ["Roseau"], None),
+    ("Dominican Republic", "DO", ["Santo Domingo"], None),
+    ("Ecuador", "EC", ["Quito"], None),
+    (
+        "Egypt",
+        "EG",
+        ["Cairo"],
+        "Government functions relocating to the New Capital east of Cairo",
+    ),
+    ("El Salvador", "SV", ["San Salvador"], None),
+    (
+        "Equatorial Guinea",
+        "GQ",
+        ["Ciudad de la Paz"],
+        "Proclaimed capital by decree in January 2026; Malabo is the former "
+        "capital and de facto seat during the relocation",
+    ),
+    ("Eritrea", "ER", ["Asmara"], None),
+    ("Estonia", "EE", ["Tallinn"], None),
+    ("Eswatini", "SZ", ["Mbabane (executive)", "Lobamba (legislative)"], None),
+    ("Ethiopia", "ET", ["Addis Ababa"], None),
+    ("Fiji", "FJ", ["Suva"], None),
+    ("Finland", "FI", ["Helsinki"], None),
+    ("France", "FR", ["Paris"], None),
+    ("Gabon", "GA", ["Libreville"], None),
+    ("Gambia", "GM", ["Banjul"], None),
+    ("Georgia", "GE", ["Tbilisi"], None),
+    ("Germany", "DE", ["Berlin"], None),
+    ("Ghana", "GH", ["Accra"], None),
+    ("Greece", "GR", ["Athens"], None),
+    ("Grenada", "GD", ["Saint George's"], None),
+    ("Guatemala", "GT", ["Guatemala City"], None),
+    ("Guinea", "GN", ["Conakry"], None),
+    ("Guinea-Bissau", "GW", ["Bissau"], None),
+    ("Guyana", "GY", ["Georgetown"], None),
+    ("Haiti", "HT", ["Port-au-Prince"], None),
+    ("Honduras", "HN", ["Tegucigalpa"], None),
+    ("Hungary", "HU", ["Budapest"], None),
+    ("Iceland", "IS", ["Reykjavík"], None),
+    ("India", "IN", ["New Delhi"], None),
+    ("Indonesia", "ID", ["Jakarta"], "Capital relocation to Nusantara in progress"),
+    ("Iran", "IR", ["Tehran"], None),
+    ("Iraq", "IQ", ["Baghdad"], None),
+    ("Ireland", "IE", ["Dublin"], None),
+    ("Israel", "IL", ["Jerusalem"], None),
+    ("Italy", "IT", ["Rome"], None),
+    ("Jamaica", "JM", ["Kingston"], None),
+    ("Japan", "JP", ["Tokyo"], None),
+    ("Jordan", "JO", ["Amman"], None),
+    ("Kazakhstan", "KZ", ["Astana"], None),
+    ("Kenya", "KE", ["Nairobi"], None),
+    ("Kiribati", "KI", ["South Tarawa"], None),
+    ("Kuwait", "KW", ["Kuwait City"], None),
+    ("Kyrgyzstan", "KG", ["Bishkek"], None),
+    ("Laos", "LA", ["Vientiane"], None),
+    ("Latvia", "LV", ["Riga"], None),
+    ("Lebanon", "LB", ["Beirut"], None),
+    ("Lesotho", "LS", ["Maseru"], None),
+    ("Liberia", "LR", ["Monrovia"], None),
+    ("Libya", "LY", ["Tripoli"], None),
+    ("Liechtenstein", "LI", ["Vaduz"], None),
+    ("Lithuania", "LT", ["Vilnius"], None),
+    ("Luxembourg", "LU", ["Luxembourg"], None),
+    ("Madagascar", "MG", ["Antananarivo"], None),
+    ("Malawi", "MW", ["Lilongwe"], None),
+    ("Malaysia", "MY", ["Kuala Lumpur"], "Putrajaya is the administrative centre"),
+    ("Maldives", "MV", ["Malé"], None),
+    ("Mali", "ML", ["Bamako"], None),
+    ("Malta", "MT", ["Valletta"], None),
+    ("Marshall Islands", "MH", ["Majuro"], None),
+    ("Mauritania", "MR", ["Nouakchott"], None),
+    ("Mauritius", "MU", ["Port Louis"], None),
+    ("Mexico", "MX", ["Mexico City"], None),
+    ("Micronesia", "FM", ["Palikir"], None),
+    ("Moldova", "MD", ["Chișinău"], None),
+    ("Monaco", "MC", ["Monaco"], None),
+    ("Mongolia", "MN", ["Ulaanbaatar"], None),
+    (
+        "Montenegro",
+        "ME",
+        ["Podgorica"],
+        "Cetinje is the constitutionally designated Old Royal Capital",
+    ),
+    ("Morocco", "MA", ["Rabat"], None),
+    ("Mozambique", "MZ", ["Maputo"], None),
+    ("Myanmar", "MM", ["Naypyidaw"], None),
+    ("Namibia", "NA", ["Windhoek"], None),
+    ("Nauru", "NR", ["Yaren"], "De facto; Nauru has no official capital"),
+    ("Nepal", "NP", ["Kathmandu"], None),
+    ("Netherlands", "NL", ["Amsterdam"], "The Hague is the seat of government"),
+    ("New Zealand", "NZ", ["Wellington"], None),
+    ("Nicaragua", "NI", ["Managua"], None),
+    ("Niger", "NE", ["Niamey"], None),
+    ("Nigeria", "NG", ["Abuja"], None),
+    ("North Korea", "KP", ["Pyongyang"], None),
+    ("North Macedonia", "MK", ["Skopje"], None),
+    ("Norway", "NO", ["Oslo"], None),
+    ("Oman", "OM", ["Muscat"], None),
+    ("Pakistan", "PK", ["Islamabad"], None),
+    ("Palau", "PW", ["Ngerulmud"], None),
+    ("Palestine", "PS", ["Ramallah"], "De facto administrative centre"),
+    ("Panama", "PA", ["Panama City"], None),
+    ("Papua New Guinea", "PG", ["Port Moresby"], None),
+    ("Paraguay", "PY", ["Asunción"], None),
+    ("Peru", "PE", ["Lima"], None),
+    ("Philippines", "PH", ["Manila"], None),
+    ("Poland", "PL", ["Warsaw"], None),
+    ("Portugal", "PT", ["Lisbon"], None),
+    ("Qatar", "QA", ["Doha"], None),
+    ("Republic of the Congo", "CG", ["Brazzaville"], None),
+    ("Romania", "RO", ["Bucharest"], None),
+    ("Russia", "RU", ["Moscow"], None),
+    ("Rwanda", "RW", ["Kigali"], None),
+    ("Saint Kitts and Nevis", "KN", ["Basseterre"], None),
+    ("Saint Lucia", "LC", ["Castries"], None),
+    ("Saint Vincent and the Grenadines", "VC", ["Kingstown"], None),
+    ("Samoa", "WS", ["Apia"], None),
+    ("San Marino", "SM", ["San Marino"], None),
+    ("São Tomé and Príncipe", "ST", ["São Tomé"], None),
+    ("Saudi Arabia", "SA", ["Riyadh"], None),
+    ("Senegal", "SN", ["Dakar"], None),
+    ("Serbia", "RS", ["Belgrade"], None),
+    ("Seychelles", "SC", ["Victoria"], None),
+    ("Sierra Leone", "SL", ["Freetown"], None),
+    ("Singapore", "SG", ["Singapore"], None),
+    ("Slovakia", "SK", ["Bratislava"], None),
+    ("Slovenia", "SI", ["Ljubljana"], None),
+    ("Solomon Islands", "SB", ["Honiara"], None),
+    ("Somalia", "SO", ["Mogadishu"], None),
+    (
+        "South Africa",
+        "ZA",
+        [
+            "Pretoria (executive)",
+            "Cape Town (legislative)",
+            "Bloemfontein (judicial)",
+        ],
+        None,
+    ),
+    ("South Korea", "KR", ["Seoul"], None),
+    ("South Sudan", "SS", ["Juba"], None),
+    ("Spain", "ES", ["Madrid"], None),
+    (
+        "Sri Lanka",
+        "LK",
+        ["Sri Jayawardenepura Kotte"],
+        "Colombo is the executive and commercial centre",
+    ),
+    ("Sudan", "SD", ["Khartoum"], None),
+    ("Suriname", "SR", ["Paramaribo"], None),
+    ("Sweden", "SE", ["Stockholm"], None),
+    ("Switzerland", "CH", ["Bern"], None),
+    ("Syria", "SY", ["Damascus"], None),
+    ("Tajikistan", "TJ", ["Dushanbe"], None),
+    ("Tanzania", "TZ", ["Dodoma"], None),
+    ("Thailand", "TH", ["Bangkok"], None),
+    ("Timor-Leste", "TL", ["Dili"], None),
+    ("Togo", "TG", ["Lomé"], None),
+    ("Tonga", "TO", ["Nuku'alofa"], None),
+    ("Trinidad and Tobago", "TT", ["Port of Spain"], None),
+    ("Tunisia", "TN", ["Tunis"], None),
+    ("Türkiye", "TR", ["Ankara"], None),
+    ("Turkmenistan", "TM", ["Ashgabat"], None),
+    ("Tuvalu", "TV", ["Funafuti"], None),
+    ("Uganda", "UG", ["Kampala"], None),
+    ("Ukraine", "UA", ["Kyiv"], None),
+    ("United Arab Emirates", "AE", ["Abu Dhabi"], None),
+    ("United Kingdom", "GB", ["London"], None),
+    ("United States", "US", ["Washington, D.C."], None),
+    ("Uruguay", "UY", ["Montevideo"], None),
+    ("Uzbekistan", "UZ", ["Tashkent"], None),
+    ("Vanuatu", "VU", ["Port Vila"], None),
+    ("Vatican City", "VA", ["Vatican City"], None),
+    ("Venezuela", "VE", ["Caracas"], None),
+    ("Vietnam", "VN", ["Hanoi"], None),
+    (
+        "Yemen",
+        "YE",
+        ["Sana'a"],
+        "Aden is the temporary seat of the internationally recognized government",
+    ),
+    ("Zambia", "ZM", ["Lusaka"], None),
+    ("Zimbabwe", "ZW", ["Harare"], None),
+]
+
+
+def main() -> None:
+    assert len(COUNTRIES) == 195, f"expected 195 countries, got {len(COUNTRIES)}"
+
+    entries = []
+    for name, iso2, capitals, note in COUNTRIES:
+        entry = {"name": name, "iso2": iso2, "capitals": capitals}
+        if note:
+            entry["note"] = note
+        entries.append(entry)
+
+    random.Random(SHUFFLE_SEED).shuffle(entries)
+
+    payload = {"version": 1, "shuffle_seed": SHUFFLE_SEED, "countries": entries}
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT.write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+    print(f"Wrote {len(entries)} countries to {OUTPUT}")
+
+
+if __name__ == "__main__":
+    main()

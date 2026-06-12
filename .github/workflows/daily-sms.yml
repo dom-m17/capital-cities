@@ -1,0 +1,54 @@
+name: daily-capital-sms
+
+on:
+  schedule:
+    # Both fire daily; the Python DST gate sends on exactly one of them,
+    # giving ~07:47 London time year-round (BST -> 06:47 UTC, GMT -> 07:47).
+    # Odd minute avoids GitHub's congested top-of-hour cron queue.
+    - cron: "47 6 * * *"
+    - cron: "47 7 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print the message instead of sending it"
+        type: boolean
+        default: true
+
+concurrency:
+  group: daily-sms
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Send daily SMS
+        run: python -m daily_capital.main ${{ inputs.dry_run == true && '--dry-run' || '' }}
+        env:
+          PYTHONPATH: src
+          TRIGGER_CRON: ${{ github.event.schedule }}
+          TWILIO_ACCOUNT_SID: ${{ secrets.TWILIO_ACCOUNT_SID }}
+          TWILIO_AUTH_TOKEN: ${{ secrets.TWILIO_AUTH_TOKEN }}
+          TWILIO_FROM: ${{ secrets.TWILIO_FROM }}
+          SMS_TO_NUMBER: ${{ secrets.SMS_TO_NUMBER }}
+
+  # GitHub disables scheduled workflows after 60 days without repo
+  # activity; re-enabling on every run resets that timer.
+  keepalive:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/daily-sms.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
